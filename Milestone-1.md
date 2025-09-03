@@ -51,3 +51,13 @@ Next go to storage on the left side and rename you datastore to (datastoreX-supe
 <img width="1239" height="353" alt="{3D6E4313-B2E0-40DE-9437-055AD7F126FB}" src="https://github.com/user-attachments/assets/664a2d83-592f-4af1-b128-0c593371b68d" />
 
 15.
+Next go under the Networking tab, and create a new Vswitch called '350-internal' and remove the uplink.
+
+<img width="539" height="220" alt="{663DD740-75AF-4AD0-87AE-F2667649391C}" src="https://github.com/user-attachments/assets/ff332dc4-d408-4f28-b8b4-6c47bc0dd727" />
+
+16.
+Then make a new portgroup named the same as the Vswitch you just made, and make sure to link it to that Vswitch.
+
+<img width="689" height="349" alt="{EBA43EA4-2E1E-4014-847F-44026AC49103}" src="https://github.com/user-attachments/assets/e9b96708-1587-441a-ae62-9d71789df079" />
+
+17.
