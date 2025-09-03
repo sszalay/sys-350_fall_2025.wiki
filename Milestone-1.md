@@ -69,3 +69,8 @@ In here I first started to create my PfSense VM.
 <img width="591" height="329" alt="{BAD2D6C7-5BF9-4EBE-98E9-9083DC6A211C}" src="https://github.com/user-attachments/assets/8f14e946-5487-4b37-8eb0-98092d242038" />
 
 19.
+Then go to the datastore browser, create a new folder called ISOs and upload the ISO from the X share drive.
+
+<img width="954" height="335" alt="{B513577E-BF48-4F8F-9DA1-6E5493183C31}" src="https://github.com/user-attachments/assets/5fdfe12f-6bf5-461d-b22a-d21a63bab7b2" />
+
+20.
