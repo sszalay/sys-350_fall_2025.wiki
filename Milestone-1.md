@@ -25,4 +25,8 @@ Click through the next menus, and select to install to the server.
 7.
 Created and wrote down the ESXi root password.
 
+8.
+When the installation is finish make sure to REMOVE the USB before you reboot the system.
+
+9.
 
