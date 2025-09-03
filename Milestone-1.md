@@ -15,3 +15,14 @@ I selected power control, and chose reset from the drop down.
 
 4. 
 Open up the virtual keyboard, and wait for the second splash screen to open the boot manger with F11.
+
+5.
+Selected to boot from my USB.
+
+6.
+Click through the next menus, and select to install to the server.
+
+7.
+Created and wrote down the ESXi root password.
+
+
