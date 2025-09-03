@@ -35,5 +35,5 @@ After the reboot login with the Root ESXi credentials.
 Next select the option 'Configure Management Network'
 
 11.
-In here change the IP, Gateway, and DNS settings.
+In here change the IP (192.168.3.225/24), Gateway (192.168.3.0), and DNS (192.168.4.4)(192.168.4.5) settings.
 
