@@ -26,7 +26,14 @@ Click through the next menus, and select to install to the server.
 Created and wrote down the ESXi root password.
 
 8.
-When the installation is finish make sure to REMOVE the USB before you reboot the system.
+When the installation is finished make sure to REMOVE the USB before you reboot the system.
 
 9.
+After the reboot login with the Root ESXi credentials.
+
+10.
+Next select the option 'Configure Management Network'
+
+11.
+In here change the IP, Gateway, and DNS settings.
 
