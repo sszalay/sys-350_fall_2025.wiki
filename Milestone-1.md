@@ -37,3 +37,12 @@ Next select the option 'Configure Management Network'
 11.
 In here change the IP (192.168.3.225/24), Gateway (192.168.3.0), and DNS (192.168.4.4)(192.168.4.5) settings.
 
+12.
+Confirm all of the changes and then restart the system.
+
+13.
+Then open a new google tab and search the host IP (192.168.3.225).
+
+<img width="902" height="367" alt="{38B9D197-6C31-4206-92E0-1D6014357E9D}" src="https://github.com/user-attachments/assets/108b0a11-4b7c-400c-81b4-5278f4014b8e" />
+
+14.
