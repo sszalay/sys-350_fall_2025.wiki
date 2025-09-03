@@ -1,0 +1,17 @@
+1.
+I took my USB and used rufus to install the ESXI installer on the USB.
+
+<img width="481" height="666" alt="{B2BE48C9-2E41-4FAC-9DF1-7352F2133350}" src="https://github.com/user-attachments/assets/80c04fe1-7d00-4bdb-93f7-8d49be274704" />
+
+2.
+I access my server via it's IP address: 192.168.3.175, and then opened up the iKVM window.
+
+<img width="1079" height="302" alt="{BDA8AECA-A47D-4CFC-8F13-9B9B98F90185}" src="https://github.com/user-attachments/assets/86ada360-cdd6-4bb5-abde-71dedca0cdf7" />
+
+3.
+I selected power control, and chose reset from the drop down.
+
+<img width="910" height="92" alt="{3CBF7CEC-04D7-4804-9EEE-024AC0853830}" src="https://github.com/user-attachments/assets/43c2dffa-17f7-4091-85e4-e473158d4491" />
+
+4. 
+Open up the virtual keyboard, and wait for the second splash screen to open the boot manger with F11.
