@@ -46,3 +46,8 @@ Then open a new google tab and search the host IP (192.168.3.225).
 <img width="902" height="367" alt="{38B9D197-6C31-4206-92E0-1D6014357E9D}" src="https://github.com/user-attachments/assets/108b0a11-4b7c-400c-81b4-5278f4014b8e" />
 
 14.
+Next go to storage on the left side and rename you datastore to (datastoreX-superX)
+
+<img width="1239" height="353" alt="{3D6E4313-B2E0-40DE-9437-055AD7F126FB}" src="https://github.com/user-attachments/assets/664a2d83-592f-4af1-b128-0c593371b68d" />
+
+15.
