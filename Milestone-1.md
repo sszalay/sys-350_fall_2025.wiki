@@ -98,6 +98,8 @@ Next we will assign IP's to both of the interfaces with option `2`:
 24.
 Next make the VM for mgmt-01. Its the same process as before but with different specs. Don't forget THIN PROVISION!!!
 
+<img width="592" height="343" alt="{DFB0A033-9622-4B83-8C7F-818616A2EFCA}" src="https://github.com/user-attachments/assets/aa8799dd-0cd1-472f-b5c0-c620f84f12ca" />
+
 25.
 Go through the install, and make a user and password.
 
