@@ -96,3 +96,10 @@ Next we will assign IP's to both of the interfaces with option `2`:
 `no dhcp`
 
 24.
+Next make the VM for mgmt-01. Its the same process as before but with different specs. Don't forget THIN PROVISION!!!
+
+25.
+Go through the install, and make a user and password.
+
+26.
+Once installed `Power off > Snapshot "Base > Power On"`
