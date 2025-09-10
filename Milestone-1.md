@@ -113,3 +113,11 @@ input the IP, Gateway, etc.
 <img width="539" height="167" alt="{30A47D98-BF68-4A51-A423-6D44A4E41284}" src="https://github.com/user-attachments/assets/b261a0f3-b586-4173-a272-1b462468398c" />
 
 28.
+Then setup CRD on mgmt-01
+
+29.
+After on mgmt-01 open the web browser, and goto `10.0.17.2`
+
+<img width="706" height="565" alt="{99AFC861-B575-4737-A1A4-C01CED7BFCB3}" src="https://github.com/user-attachments/assets/8e942dc2-d0c0-475d-b2e9-4cb69dbdede7" />
+
+30.
