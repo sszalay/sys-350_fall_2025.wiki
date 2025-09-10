@@ -40,15 +40,21 @@ In here change the IP (192.168.3.225/24), Gateway (192.168.3.0), and DNS (192.16
 12.
 Confirm all of the changes and then restart the system.
 
+### Deliverable 1:
+
 13.
 Then open a new google tab and search the host IP (192.168.3.225).
 
 <img width="902" height="367" alt="{38B9D197-6C31-4206-92E0-1D6014357E9D}" src="https://github.com/user-attachments/assets/108b0a11-4b7c-400c-81b4-5278f4014b8e" />
 
+### Deliverable 2:
+
 14.
 Next go to storage on the left side and rename you datastore to (datastoreX-superX)
 
 <img width="1239" height="353" alt="{3D6E4313-B2E0-40DE-9437-055AD7F126FB}" src="https://github.com/user-attachments/assets/664a2d83-592f-4af1-b128-0c593371b68d" />
+
+### Deliverable 3:
 
 15.
 Next go under the Networking tab, and create a new Vswitch called '350-internal' and remove the uplink.
@@ -135,6 +141,8 @@ Make sure this is unchecked
 
 31.
 Then set and save a new admin password.
+
+### Deliverable 4:
 
 32.
 Check to make sure everything is working with:
