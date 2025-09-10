@@ -84,3 +84,6 @@ The configure the interfaces as:
 `LAN --> vmx1`
 
 22.
+When it finishes booting power off, and create a snapshot called `Base`
+
+23.
