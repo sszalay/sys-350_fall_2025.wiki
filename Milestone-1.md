@@ -105,3 +105,11 @@ Go through the install, and make a user and password.
 
 26.
 Once installed `Power off > Snapshot "Base > Power On"`
+
+27.
+Once back onto mgmt-01 login. Then open a terminal window and run `nmtui` edit the connect of `Wired Connection 2`
+input the IP, Gateway, etc.
+
+<img width="539" height="167" alt="{30A47D98-BF68-4A51-A423-6D44A4E41284}" src="https://github.com/user-attachments/assets/b261a0f3-b586-4173-a272-1b462468398c" />
+
+28.
