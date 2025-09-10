@@ -134,3 +134,13 @@ Make sure this is unchecked
 <img width="619" height="164" alt="{8AE57AAB-AA80-4220-9E68-711F3349A7CD}" src="https://github.com/user-attachments/assets/e2d52698-6b26-4223-9356-f13b31a0e26b" />
 
 31.
+Then set and save a new admin password.
+
+32.
+Check to make sure everything is working with:
+
+`ip a | grep 'inet'`
+
+`ping -c 2 google.com`
+
+<img width="848" height="466" alt="{8486B394-128E-4F59-B3BF-1E5AA345CE6B}" src="https://github.com/user-attachments/assets/690cd3f2-357d-4df2-b6a9-ad9cbe8eacaa" />
