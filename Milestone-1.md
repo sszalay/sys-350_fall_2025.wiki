@@ -1,3 +1,7 @@
+## Network Diagram:
+
+<img width="634" height="513" alt="{CA4C86C2-2A79-481D-8998-14FE7271A70E}" src="https://github.com/user-attachments/assets/467a3b91-7c47-4741-9f48-7d3ad61cb92e" />
+
 1.
 I took my USB and used rufus to install the ESXI installer on the USB.
 
