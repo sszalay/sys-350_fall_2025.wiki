@@ -64,7 +64,7 @@ Then make a new portgroup named the same as the Vswitch you just made, and make 
 Go to VM's and select the option to create a new VM.
 
 18.
-In here I first started to create my PfSense VM.
+In here I first started to create my PfSense VM. MAKE SURE IT IS THIN PROVISION!!
 
 <img width="591" height="329" alt="{BAD2D6C7-5BF9-4EBE-98E9-9083DC6A211C}" src="https://github.com/user-attachments/assets/8f14e946-5487-4b37-8eb0-98092d242038" />
 
