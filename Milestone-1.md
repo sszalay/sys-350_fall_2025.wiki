@@ -125,3 +125,12 @@ After on mgmt-01 open the web browser, and goto `10.0.17.2` Default creds are:
 <img width="706" height="565" alt="{99AFC861-B575-4737-A1A4-C01CED7BFCB3}" src="https://github.com/user-attachments/assets/8e942dc2-d0c0-475d-b2e9-4cb69dbdede7" />
 
 30.
+Click through to change these settings:
+
+<img width="772" height="443" alt="{2944F4C8-DD51-4F99-AE4D-A1A2C98E7719}" src="https://github.com/user-attachments/assets/888f67ce-4483-4ecc-84d9-217a950f4cf2" />
+
+Make sure this is unchecked
+
+<img width="619" height="164" alt="{8AE57AAB-AA80-4220-9E68-711F3349A7CD}" src="https://github.com/user-attachments/assets/e2d52698-6b26-4223-9356-f13b31a0e26b" />
+
+31.
