@@ -87,3 +87,12 @@ The configure the interfaces as:
 When it finishes booting power off, and create a snapshot called `Base`
 
 23.
+Next we will assign IP's to both of the interfaces with option `2`:
+
+`vmx0 --> 192.168.3.35/24`
+`default gateway --> 192.168.3.250`
+
+`vmx1 --> 10.0.17.2/24`
+`no dhcp`
+
+24.
