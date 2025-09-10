@@ -2,6 +2,8 @@
 
 <img width="624" height="505" alt="{1FE290C3-B9E5-4D21-A3EE-358CEEBD749E}" src="https://github.com/user-attachments/assets/f141e8a9-0fe6-4e78-a8e7-562908f56db5" />
 
+## Lab Steps & Deliverables:
+
 1.
 I took my USB and used rufus to install the ESXI installer on the USB.
 
