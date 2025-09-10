@@ -74,7 +74,13 @@ Then go to the datastore browser, create a new folder called ISOs and upload the
 <img width="954" height="335" alt="{B513577E-BF48-4F8F-9DA1-6E5493183C31}" src="https://github.com/user-attachments/assets/5fdfe12f-6bf5-461d-b22a-d21a63bab7b2" />
 
 20.
-
 Go through the installation. Make sure to press space to select the drive. When it prompts to reboot. `Power off > Switch CD to Host Device > Power On`
 
 21.
+The configure the interfaces as:
+
+`WAN --> vmx0`
+
+`LAN --> vmx1`
+
+22.
