@@ -1,4 +1,5 @@
 ## Network Diagram:
+`**this is before the completion of Milestone 2`
 
 <img width="624" height="505" alt="487913910-f141e8a9-0fe6-4e78-a8e7-562908f56db5" src="https://github.com/user-attachments/assets/046414b7-2d5a-4e86-95e2-a7d006491fcf" />
 
