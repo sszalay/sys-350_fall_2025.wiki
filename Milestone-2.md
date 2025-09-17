@@ -20,7 +20,7 @@ Next we are going to make a new VM for our ADDS server.
 <img width="726" height="558" alt="{3B03D51C-CBA4-4913-B2BB-354635F11BE7}" src="https://github.com/user-attachments/assets/91264cfd-cc53-40ba-b09f-e039d8b237d8" />
 
 3.
-Then power on the VM and open it. Click through the Windows Server 2019 installer. When you get here wait for install.
+Then power on the VM and open it. Click through the Windows Server 2019 installer. A window will popup with 4 types of installation. Make sure you choose the second one DESKTOP ENVIRONMENT. When you get here wait for install.
 
 <img width="1030" height="803" alt="{D272DE0E-B936-4950-A5BE-68D7B3F414C5}" src="https://github.com/user-attachments/assets/659080c4-5381-4bf7-addc-a4fe8b21e5e0" />
 
