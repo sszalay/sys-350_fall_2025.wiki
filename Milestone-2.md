@@ -1,1 +1,3 @@
-hi
+## Lab Steps & Deliverables:
+
+1.
