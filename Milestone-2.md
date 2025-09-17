@@ -15,7 +15,7 @@ Next we are going to make a new VM for our ADDS server.
 
 <img width="940" height="602" alt="{4F5F81B6-7422-4828-B4E5-AC514C1E7C06}" src="https://github.com/user-attachments/assets/8948882e-38e4-4d01-b2ae-fec5d785d477" />
 
-<img width="577" height="375" alt="{6AB9AC6E-B119-4965-A2B2-8AAC7062AE54}" src="https://github.com/user-attachments/assets/2feaa76d-dd74-4065-b025-066be43a1aeb" />
+<img width="654" height="424" alt="{8E929333-6335-451B-B688-9FEDED5FCD3C}" src="https://github.com/user-attachments/assets/7f3ae405-d11e-4fdf-ac26-878c8261694e" />
 
 <img width="637" height="487" alt="{E0FBF3A2-D24E-4946-810F-299A0C223C0A}" src="https://github.com/user-attachments/assets/eb7df0c5-d7ee-4342-af29-353c687642a5" />
 
