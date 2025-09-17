@@ -3,6 +3,6 @@
 1.
 Log onto the VMware ESXi Host Client, and go to your datastore browser. Open the ISO's folder and click upload. Choose Windows Server 2019.
 
-<img width="1084" height="591" alt="{98519E31-7150-40DF-B0C4-D0541CF8F038}" src="https://github.com/user-attachments/assets/d67dee7d-937e-4e0e-869a-f07167bc636f" />
+<img width="931" height="511" alt="{241F7921-ABF9-46DD-9CB8-FC56E5BD67C4}" src="https://github.com/user-attachments/assets/876eec89-fdaa-4de9-9ce4-83ec9e535cb8" />
 
 2.
