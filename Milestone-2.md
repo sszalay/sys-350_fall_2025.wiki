@@ -25,3 +25,8 @@ Then power on the VM and open it. Click through the Windows Server 2019 installe
 <img width="1030" height="803" alt="{D272DE0E-B936-4950-A5BE-68D7B3F414C5}" src="https://github.com/user-attachments/assets/659080c4-5381-4bf7-addc-a4fe8b21e5e0" />
 
 4.
+After a while the installation with end up to a big screen telling you to create an admin user name and password. Here you want to enter `Ctrl+Shift+F3`. This will bypass. After waiting a little bit more. You should be put into a windows environment with a sys-prep window in the middle. If you can't use the mouse. Use the `TAB` key to navigate to `Windows -> Windows PowerShell -> PowerShell`. Inside the PowerShell window run the command `sconfig`.
+
+<img width="911" height="789" alt="{0ED8DE08-211F-4872-9382-1B9B7170F06F}" src="https://github.com/user-attachments/assets/16803d81-43ad-4353-bb8c-85edf8b6741f" />
+
+5.
