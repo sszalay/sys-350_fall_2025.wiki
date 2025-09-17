@@ -19,3 +19,5 @@ Next we are going to make a new VM for our ADDS server.
 
 <img width="726" height="558" alt="{3B03D51C-CBA4-4913-B2BB-354635F11BE7}" src="https://github.com/user-attachments/assets/91264cfd-cc53-40ba-b09f-e039d8b237d8" />
 
+3.
+Then power on the VM and open it. Click through the Windows Server 2019 installer.
