@@ -13,7 +13,7 @@ Log onto the VMware ESXi Host Client, and go to your datastore browser. Open the
 2.
 Next we are going to make a new VM for our ADDS server.
 
-<img width="1045" height="674" alt="{28B6ABC1-614C-4517-836B-A6944DE40203}" src="https://github.com/user-attachments/assets/ca7d549c-0507-493f-9d14-b85c33c19719" />
+<img width="1050" height="668" alt="{ED6F41B9-745F-4A15-8920-190174C1D1F7}" src="https://github.com/user-attachments/assets/6ae734e1-2710-4ff1-9c9b-05cff761d82c" />
 
 <img width="654" height="424" alt="{8E929333-6335-451B-B688-9FEDED5FCD3C}" src="https://github.com/user-attachments/assets/7f3ae405-d11e-4fdf-ac26-878c8261694e" />
 
