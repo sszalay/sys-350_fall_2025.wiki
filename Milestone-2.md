@@ -46,7 +46,7 @@ Next in the top right of the VM window select `Actions > Guest OS > Install VMwa
 <img width="408" height="191" alt="{C8170152-11D3-44C3-8AB1-E01BC9083F7C}" src="https://github.com/user-attachments/assets/88f13d8a-4fb9-4678-b566-1bad6e46e1e5" />
 
 7.
-Once you have booted back into the VM. Open a PowerShell Window and run through this code LINE BY LINE.
+Once you have booted back into the VM. Open a PowerShell Window and run through this code LINE BY LINE. BEFORE MAKE SURE YOU ARE ON `VM Network`
 
 ```
 Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
