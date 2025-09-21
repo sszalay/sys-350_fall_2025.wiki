@@ -44,3 +44,24 @@ Next in the top right of the VM window select `Actions > Guest OS > Install VMwa
 <img width="716" height="783" alt="{79ACDC1C-7FE9-4421-B7AB-744B19E5AF34}" src="https://github.com/user-attachments/assets/31dc5fd4-afd4-4d96-91ae-c42de09ac1e7" />
 
 <img width="408" height="191" alt="{C8170152-11D3-44C3-8AB1-E01BC9083F7C}" src="https://github.com/user-attachments/assets/88f13d8a-4fb9-4678-b566-1bad6e46e1e5" />
+
+7.
+Once you have booted back into the VM. Open a PowerShell Window and run through this code LINE BY LINE.
+
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+# a good time to complete via remote ssh
+Set-Service -Name sshd -StartupType 'Automatic'
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+Write-Host "Create a deployer user: Enter Password"
+$pw = Read-Host -AsSecureString
+New-LocalUser -Name deployer -Password $pw -AccountNeverExpires -PasswordNeverExpires:$true
+Add-LocalGroupMember -Group Administrators -Member deployer
+Write-Host "Pull down unattend.xml and then sysprep the box"
+wget https://raw.githubusercontent.com/gmcyber/480share/master/unattend.xml -Outfile C:\Unattend.xml
+C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
+Write-Host "Set Power to High Performance"
+powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
+```
