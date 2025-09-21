@@ -32,3 +32,12 @@ After a while the installation with end up to a big screen telling you to create
 <img width="911" height="789" alt="{0ED8DE08-211F-4872-9382-1B9B7170F06F}" src="https://github.com/user-attachments/assets/16803d81-43ad-4353-bb8c-85edf8b6741f" />
 
 5.
+Next hit `6` to make sure you have all of the updates. Then Hit `6` to set updates to manual. Next hit `9` for date and time. Then in the new window change the time zone to eastern standard time. You might also have to change the time to be correct after that.
+
+<img width="949" height="781" alt="{205C266A-36F7-453C-840C-F491C749AA2C}" src="https://github.com/user-attachments/assets/13fb4561-37c5-45b3-93da-9a3491557dc2" />
+
+<img width="585" height="606" alt="{88549453-3B83-49DB-B5B6-F924CCAE3C97}" src="https://github.com/user-attachments/assets/9ee7c397-66be-4913-9915-37744cfaa5dd" />
+
+6.
+
+ 
