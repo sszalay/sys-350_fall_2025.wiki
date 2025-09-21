@@ -65,3 +65,11 @@ C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.
 Write-Host "Set Power to High Performance"
 powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 ```
+
+8.
+After it will restart the VM finish the sysprep. Then when you get to the login screen poweroff the VM. Then switch the network back to `350-internal` and switch the CDROM to `Host Device`. Then take a snapshot and call it `Base`
+
+<img width="454" height="606" alt="{5EE9DCC8-FAF2-4C8B-BE57-131E7D52977A}" src="https://github.com/user-attachments/assets/976b022b-c182-4b40-9279-bb2dbc77496e" />
+
+9.
+
