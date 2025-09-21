@@ -39,5 +39,8 @@ Next hit `6` to make sure you have all of the updates. Then Hit `6` to set updat
 <img width="585" height="606" alt="{88549453-3B83-49DB-B5B6-F924CCAE3C97}" src="https://github.com/user-attachments/assets/9ee7c397-66be-4913-9915-37744cfaa5dd" />
 
 6.
+Next in the top right of the VM window select `Actions > Guest OS > Install VMware Tools`. A small window will pop-up in the corner. Select it and then run the setup64. Install as normal. After it installs a window will pop-up and say to restart, do as follows.
 
- 
+<img width="716" height="783" alt="{79ACDC1C-7FE9-4421-B7AB-744B19E5AF34}" src="https://github.com/user-attachments/assets/31dc5fd4-afd4-4d96-91ae-c42de09ac1e7" />
+
+<img width="408" height="191" alt="{C8170152-11D3-44C3-8AB1-E01BC9083F7C}" src="https://github.com/user-attachments/assets/88f13d8a-4fb9-4678-b566-1bad6e46e1e5" />
