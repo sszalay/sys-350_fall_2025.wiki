@@ -72,4 +72,12 @@ After it will restart the VM finish the sysprep. Then when you get to the login 
 <img width="454" height="606" alt="{5EE9DCC8-FAF2-4C8B-BE57-131E7D52977A}" src="https://github.com/user-attachments/assets/976b022b-c182-4b40-9279-bb2dbc77496e" />
 
 9.
+After powering on the VM again make sure to set a password for the `Administrator` user. Next when you boot into the desktop open PowerShell and run `sconfig` and apply these settings:
+
+```
+IP: 10.0.17.4/24
+GW: 10.0.17.2
+Hostname: dc1-scott
+Domain Name: scott.local
+```
 
