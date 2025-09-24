@@ -89,3 +89,6 @@ if you can't join your domain try workgroup instead of domain:
 <img width="460" height="42" alt="{7043383B-8AAA-4C40-8146-E290FECC9D4A}" src="https://github.com/user-attachments/assets/3fd04462-12e3-48c0-8106-e5287c1a8739" />
 
 10.
+Open Server Manager, and click `Manage` in the top right corner. Then select these server roles to add:
+
+<img width="787" height="559" alt="{0FDEEF80-7BDD-44E8-9745-149E9118FA83}" src="https://github.com/user-attachments/assets/bd696304-3320-4ad0-b045-e7549fae7633" />
