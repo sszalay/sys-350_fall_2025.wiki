@@ -92,3 +92,8 @@ if you can't join your domain try workgroup instead of domain:
 Open Server Manager, and click `Manage` in the top right corner. Then select these server roles to add:
 
 <img width="787" height="559" alt="{0FDEEF80-7BDD-44E8-9745-149E9118FA83}" src="https://github.com/user-attachments/assets/bd696304-3320-4ad0-b045-e7549fae7633" />
+
+11.
+After the installation has finished click on `promote this server to a domain controller`. In the new pop-up window select `Add a new forest` and give it a name. 
+
+<img width="892" height="568" alt="{F7239557-44B6-4CB7-B7D6-4701B96564AF}" src="https://github.com/user-attachments/assets/b95667ff-3cc5-4ecd-9ffb-58e2d9c298e8" />
