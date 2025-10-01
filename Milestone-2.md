@@ -133,6 +133,10 @@ DONT FORGET `dc1` PTR
 
 <img width="412" height="469" alt="Screenshot 2025-10-01 at 4 25 09 PM" src="https://github.com/user-attachments/assets/198bbf62-9750-4d77-a705-552aa90a7f5c" />
 
+Test with a ping to the hostname instead of the IP:
+
+<img width="479" height="375" alt="Screenshot 2025-10-01 at 4 24 15 PM" src="https://github.com/user-attachments/assets/934572ad-59de-4735-9aa5-1ebe860ca501" />
+
 15.
 
 
