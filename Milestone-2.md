@@ -140,5 +140,10 @@ Test with a ping to the hostname instead of the IP:
 15.
 Next do the same for the IPMI and vCenter (which is not installed yet)
 
+<img width="352" height="366" alt="Screenshot 2025-10-01 at 4 34 02 PM" src="https://github.com/user-attachments/assets/9fd26e39-7c77-4bed-aede-aadb3778fbb0" />
 
+<img width="508" height="395" alt="Screenshot 2025-10-01 at 4 35 16 PM" src="https://github.com/user-attachments/assets/ebf70cff-cbea-4bf1-b9a5-c25174beedc0" />
 
+<img width="353" height="366" alt="Screenshot 2025-10-01 at 4 36 26 PM" src="https://github.com/user-attachments/assets/09b2da3e-02fe-44e5-8856-4eaa0de8816e" />
+
+16.
