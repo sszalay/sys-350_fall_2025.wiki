@@ -151,4 +151,6 @@ Next go back to `mgmt-01` run `nmtui` and change the DNS to be 'dc1-scott':
 
 <img width="831" height="519" alt="Screenshot 2025-10-01 at 4 54 52 PM" src="https://github.com/user-attachments/assets/686d6446-af1a-44ea-89f3-c6f3662f7e5a" />
 
+### Deliverable 1:
+
 17.
