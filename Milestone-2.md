@@ -162,5 +162,11 @@ ssh scott-adm@scott.local@10.0.17.4
 
 <img width="1107" height="700" alt="Screenshot 2025-10-01 at 5 01 32 PM" src="https://github.com/user-attachments/assets/3613770d-3e97-43d1-9638-da46061e246d" />
 
+big commands used in this deliverable:
+```
+Get-ADUser scott-adm | Get-ADPrincipalGroupMembership | Select-Object name
+
+Get-DnsServerResourceRecord -ZoneName scott.local -RRType A
+```
 
 18.
