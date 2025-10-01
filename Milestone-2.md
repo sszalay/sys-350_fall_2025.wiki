@@ -84,10 +84,6 @@ Domain Name: scott.local
 
 <img width="453" height="113" alt="{9E2F19AD-5DE3-4BB7-8197-2045D42C67CB}" src="https://github.com/user-attachments/assets/491a38ea-2e48-4609-b3ef-a4a59b3a3889" />
 
-if you can't join your domain try workgroup instead of domain:
-
-<img width="460" height="42" alt="{7043383B-8AAA-4C40-8146-E290FECC9D4A}" src="https://github.com/user-attachments/assets/3fd04462-12e3-48c0-8106-e5287c1a8739" />
-
 10.
 Open Server Manager, and click `Manage` in the top right corner. Then select these server roles to add:
 
