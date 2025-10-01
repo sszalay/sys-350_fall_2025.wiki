@@ -138,7 +138,7 @@ Test with a ping to the hostname instead of the IP:
 <img width="479" height="375" alt="Screenshot 2025-10-01 at 4 24 15 PM" src="https://github.com/user-attachments/assets/934572ad-59de-4735-9aa5-1ebe860ca501" />
 
 15.
-
+Next do the same for the IPMI and vCenter (which is not installed yet)
 
 
 
