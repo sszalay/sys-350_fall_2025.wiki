@@ -123,3 +123,4 @@ After the restart and logging back in. We will next make a named admin user foll
 <img width="467" height="264" alt="Screenshot 2025-10-01 at 4 11 13 PM" src="https://github.com/user-attachments/assets/8d69f7fc-3325-4f97-9849-7b37360d1e61" />
 
 14.
+Next we will set up A and PTR records for `pf-25` and `mgmt-01`:
