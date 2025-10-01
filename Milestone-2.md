@@ -147,9 +147,9 @@ Next do the same for the IPMI and vCenter (which is not installed yet)
 <img width="353" height="366" alt="Screenshot 2025-10-01 at 4 36 26 PM" src="https://github.com/user-attachments/assets/09b2da3e-02fe-44e5-8856-4eaa0de8816e" />
 
 16.
-Next go back to `mgmt-01` run `nmtui` and change the DNS to be 'dc1-scott':
+Next go back to `mgmt-01` run `nmtui` and change the DNS to be 'dc1-scott'. Also change the search domain to `scott.local`:
 
-<img width="831" height="519" alt="Screenshot 2025-10-01 at 4 54 52 PM" src="https://github.com/user-attachments/assets/686d6446-af1a-44ea-89f3-c6f3662f7e5a" />
+<img width="1104" height="692" alt="Screenshot 2025-10-01 at 5 09 28 PM" src="https://github.com/user-attachments/assets/1247f450-77b1-42f6-a1d7-3c6bb0bd6663" />
 
 ### Deliverable 1:
 
