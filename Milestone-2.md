@@ -112,3 +112,4 @@ Here are the settings for setting up the domain. Also make sure you didn't set t
 After the installation the machine will restart.
 
 13.
+After the restart and logging back in. We will next make a named admin user following this naming convention `yourname-adm`
