@@ -133,5 +133,5 @@ DONT FORGET `dc1` PTR
 
 <img width="359" height="369" alt="Screenshot 2025-10-01 at 4 18 37 PM" src="https://github.com/user-attachments/assets/ab3ae8e6-9a44-4101-bf3d-492b08551725" />
 
-<img width="412" height="469" alt="Screenshot 2025-10-01 at 4 25 09 PM" src="https://github.com/user-attachments/assets/336b1b39-5ac1-46d4-b5de-7dd6ad99f1f1" />
+
 
