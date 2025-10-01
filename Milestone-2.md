@@ -112,4 +112,14 @@ Here are the settings for setting up the domain. Also make sure you didn't set t
 After the installation the machine will restart.
 
 13.
-After the restart and logging back in. We will next make a named admin user following this naming convention `yourname-adm`
+After the restart and logging back in. We will next make a named admin user following this naming convention `yourname-adm`. After creating this user we will add them to `Domain Admins` and `Enterprise Admins`
+
+<img width="1099" height="747" alt="Screenshot 2025-10-01 at 3 14 43 PM" src="https://github.com/user-attachments/assets/a3a34d35-2e07-498b-8760-12c3ad1c31fb" />
+
+<img width="443" height="380" alt="Screenshot 2025-10-01 at 3 15 25 PM" src="https://github.com/user-attachments/assets/411aa09e-b0e0-439a-9880-675e3265998f" />
+
+<img width="897" height="458" alt="Screenshot 2025-10-01 at 4 10 36 PM" src="https://github.com/user-attachments/assets/93ebba48-d3e4-4cf3-80ce-db2c39d0b90e" />
+
+<img width="467" height="264" alt="Screenshot 2025-10-01 at 4 11 13 PM" src="https://github.com/user-attachments/assets/8d69f7fc-3325-4f97-9849-7b37360d1e61" />
+
+14.
