@@ -93,3 +93,18 @@ Open Server Manager, and click `Manage` in the top right corner. Then select the
 After the installation has finished click on `promote this server to a domain controller`. In the new pop-up window select `Add a new forest` and give it a name. 
 
 <img width="892" height="568" alt="{F7239557-44B6-4CB7-B7D6-4701B96564AF}" src="https://github.com/user-attachments/assets/b95667ff-3cc5-4ecd-9ffb-58e2d9c298e8" />
+
+12.
+Here are the settings for setting up the domain. Also make sure you didn't set the workgroup to your domain name. If you did go back to sconfig and change it.
+
+<img width="764" height="623" alt="Screenshot 2025-10-01 at 2 41 14 PM" src="https://github.com/user-attachments/assets/5ffba01f-48e1-4ba6-8a6c-917b5141c5d4" />
+
+<img width="764" height="622" alt="Screenshot 2025-10-01 at 2 41 26 PM" src="https://github.com/user-attachments/assets/a34b5cc7-6ade-41dd-ad31-d3c5b38bc38c" />
+
+<img width="770" height="628" alt="Screenshot 2025-10-01 at 2 41 33 PM" src="https://github.com/user-attachments/assets/abfa85dc-3290-43c5-9677-1885de0cf386" />
+
+<img width="771" height="623" alt="Screenshot 2025-10-01 at 2 41 39 PM" src="https://github.com/user-attachments/assets/4ae3f8c1-067a-4a54-923c-d244d860f12b" />
+
+<img width="771" height="623" alt="Screenshot 2025-10-01 at 2 41 52 PM" src="https://github.com/user-attachments/assets/c6f046fd-9bc8-49ad-8364-2efafe622742" />
+
+<img width="769" height="626" alt="Screenshot 2025-10-01 at 2 42 31 PM" src="https://github.com/user-attachments/assets/e678f500-d0b3-4834-8194-a0fca79260a9" />
