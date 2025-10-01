@@ -124,3 +124,14 @@ After the restart and logging back in. We will next make a named admin user foll
 
 14.
 Next we will set up A and PTR records for `pf-25` and `mgmt-01`. Also make sure that `dc01` gets a PTR record:
+
+<img width="1098" height="660" alt="Screenshot 2025-10-01 at 4 16 28 PM" src="https://github.com/user-attachments/assets/b1a0c774-2912-498d-883e-5847c6eae5bb" />
+
+<img width="766" height="539" alt="Screenshot 2025-10-01 at 4 19 23 PM" src="https://github.com/user-attachments/assets/12d23a1b-7bd5-4a43-9919-e691eb074706" />
+
+<img width="762" height="527" alt="Screenshot 2025-10-01 at 4 17 03 PM" src="https
+
+<img width="359" height="369" alt="Screenshot 2025-10-01 at 4 18 37 PM" src="https://github.com/user-attachments/assets/ab3ae8e6-9a44-4101-bf3d-492b08551725" />
+
+<img width="412" height="469" alt="Screenshot 2025-10-01 at 4 25 09 PM" src="https://github.com/user-attachments/assets/336b1b39-5ac1-46d4-b5de-7dd6ad99f1f1" />
+
