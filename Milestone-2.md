@@ -108,3 +108,7 @@ Here are the settings for setting up the domain. Also make sure you didn't set t
 <img width="771" height="623" alt="Screenshot 2025-10-01 at 2 41 52 PM" src="https://github.com/user-attachments/assets/c6f046fd-9bc8-49ad-8364-2efafe622742" />
 
 <img width="769" height="626" alt="Screenshot 2025-10-01 at 2 42 31 PM" src="https://github.com/user-attachments/assets/e678f500-d0b3-4834-8194-a0fca79260a9" />
+
+After the installation the machine will restart.
+
+13.
