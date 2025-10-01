@@ -131,7 +131,10 @@ Next we will set up A and PTR records for `pf-25` and `mgmt-01`. Also make sure 
 
 DONT FORGET `dc1` PTR
 
-<img width="359" height="369" alt="Screenshot 2025-10-01 at 4 18 37 PM" src="https://github.com/user-attachments/assets/ab3ae8e6-9a44-4101-bf3d-492b08551725" />
+<img width="412" height="469" alt="Screenshot 2025-10-01 at 4 25 09 PM" src="https://github.com/user-attachments/assets/198bbf62-9750-4d77-a705-552aa90a7f5c" />
+
+15.
+
 
 
 
