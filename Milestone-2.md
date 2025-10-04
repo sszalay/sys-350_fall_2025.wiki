@@ -170,3 +170,6 @@ Get-DnsServerResourceRecord -ZoneName scott.local -RRType A
 ```
 
 18.
+This next major part of this milestone is installing/setting up vCenter. Here is the link to the video tutorial provided in the documentation.
+
+https://drive.google.com/file/d/1IjURvaxPwUdoBzInhBUXNPHzI1FZfX9q/view
