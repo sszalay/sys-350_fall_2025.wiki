@@ -182,8 +182,7 @@ Then run these few commands to test connectivity (obviously this ping won't be s
 We can also add `super25.cyber.local` to `/etc/hosts`:
 <img width="742" height="731" alt="Screenshot 2025-10-04 at 3 17 16 PM" src="https://github.com/user-attachments/assets/ab8ea7ce-5482-4fac-a65a-d4de747aee72" />
 
-<img width="684" height="254" alt="Screenshot 2025-10-04 at 3 17 52 PM" src="https://github.com/user-attachments/assets/83138b28-c6ff-474e-9351-3de540de3589" />
-
+<img width="753" height="298" alt="Screenshot 2025-10-04 at 3 19 51 PM" src="https://github.com/user-attachments/assets/bd6fedc4-3cce-4485-a18a-77b3677e16ac" />
 
 19.
 Now we can actually install vCenter.
