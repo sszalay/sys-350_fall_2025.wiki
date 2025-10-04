@@ -177,7 +177,8 @@ On `mgmt01` make sure your connected to the domain and to `Wired connection 2`
 <img width="342" height="290" alt="Screenshot 2025-10-04 at 2 58 57 PM" src="https://github.com/user-attachments/assets/eca0da68-1c89-4e9b-a603-b61aaa871c5e" />
 
 Then run these few commands to test connectivity (obviously this ping won't be successful this is to show that we have made records for vcenter):
-<img width="1016" height="660" alt="Screenshot 2025-10-04 at 3 01 49 PM" src="https://github.com/user-attachments/assets/4069d78b-ca13-4a94-9be8-080c9221e288" />
+<img width="981" height="775" alt="Screenshot 2025-10-04 at 3 13 07 PM" src="https://github.com/user-attachments/assets/03f32476-87a7-4931-85d9-943ae454e27f" />
+
 
 19.
 Now we can actually install vCenter.
