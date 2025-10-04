@@ -170,6 +170,11 @@ Get-DnsServerResourceRecord -ZoneName scott.local -RRType A
 ```
 
 18.
-This next major part of this milestone is installing/setting up vCenter. Here is the link to the video tutorial provided in the documentation.
+This next major part of this milestone is installing/setting up vCenter. Here is the link to the video tutorial provided in the documentation: https://drive.google.com/file/d/1IjURvaxPwUdoBzInhBUXNPHzI1FZfX9q/view. Before installing make sure everything is in order beforehand.
 
-https://drive.google.com/file/d/1IjURvaxPwUdoBzInhBUXNPHzI1FZfX9q/view
+
+On `mgmt01` make sure your connected to the domain and to `Wired connection 2`
+<img width="342" height="290" alt="Screenshot 2025-10-04 at 2 58 57 PM" src="https://github.com/user-attachments/assets/eca0da68-1c89-4e9b-a603-b61aaa871c5e" />
+
+Then run these few commands to test connectivity:
+<img width="1016" height="660" alt="Screenshot 2025-10-04 at 3 01 49 PM" src="https://github.com/user-attachments/assets/4069d78b-ca13-4a94-9be8-080c9221e288" />
