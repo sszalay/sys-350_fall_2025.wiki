@@ -179,6 +179,11 @@ On `mgmt01` make sure your connected to the domain and to `Wired connection 2`
 Then run these few commands to test connectivity (obviously this ping won't be successful this is to show that we have made records for vcenter):
 <img width="981" height="775" alt="Screenshot 2025-10-04 at 3 13 07 PM" src="https://github.com/user-attachments/assets/03f32476-87a7-4931-85d9-943ae454e27f" />
 
+We can also add `super25.cyber.local` to `/etc/hosts`:
+<img width="742" height="731" alt="Screenshot 2025-10-04 at 3 17 16 PM" src="https://github.com/user-attachments/assets/ab8ea7ce-5482-4fac-a65a-d4de747aee72" />
+
+<img width="684" height="254" alt="Screenshot 2025-10-04 at 3 17 52 PM" src="https://github.com/user-attachments/assets/83138b28-c6ff-474e-9351-3de540de3589" />
+
 
 19.
 Now we can actually install vCenter.
