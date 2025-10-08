@@ -197,3 +197,19 @@ Now to install vCenter we first need to mount the cd to the `mgmt01` box. Make s
 <img width="277" height="507" alt="Screenshot 2025-10-08 at 10 42 47 AM" src="https://github.com/user-attachments/assets/efd87613-d8b9-4b02-9293-1ccee7c5ca2d" />
 
 21.
+Double click on the disc then enter you password. After I ran these commands to start the UI installer.
+
+```
+cd /media/champuser
+ls
+cd VMware\ VCSA/
+ls
+cd vcsa-ui-installer/
+ls
+cd lin64/
+ls
+./installer
+```
+
+Which gets this window to pop up:
+<img width="1038" height="833" alt="Screenshot 2025-10-08 at 10 54 57 AM" src="https://github.com/user-attachments/assets/f23991de-508e-4270-94d7-3fb1592459b4" />
