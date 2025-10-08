@@ -201,13 +201,9 @@ Double click on the disc then enter you password. After I ran these commands to 
 
 ```
 cd /media/champuser
-ls
 cd VMware\ VCSA/
-ls
 cd vcsa-ui-installer/
-ls
 cd lin64/
-ls
 ./installer
 ```
 
