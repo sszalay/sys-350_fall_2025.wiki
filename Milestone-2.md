@@ -185,4 +185,15 @@ We can also add `super25.cyber.local` to `/etc/hosts`:
 <img width="753" height="298" alt="Screenshot 2025-10-04 at 3 19 51 PM" src="https://github.com/user-attachments/assets/bd6fedc4-3cce-4485-a18a-77b3677e16ac" />
 
 19.
-Now we can actually install vCenter.
+Now we need to connect to `pool.ntp.org`. For me this didn't work I would try to start `ntpd` and it would stop immediately. So i decided to continue with installing vCenter.
+
+<img width="1405" height="418" alt="Screenshot 2025-10-07 at 3 24 06 PM" src="https://github.com/user-attachments/assets/2c477f86-2396-4906-93a4-d54d845ba096" />
+
+20.
+Now to install vCenter we first need to mount the cd to the `mgmt01` box. Make sure to hit the connect switch before saving the settings. After it should be on the `mgmt01` desktop.
+
+<img width="808" height="616" alt="Screenshot 2025-10-08 at 10 42 37 AM" src="https://github.com/user-attachments/assets/422ce0fa-f9c7-40a7-8901-5c78207a16d1" />
+
+<img width="277" height="507" alt="Screenshot 2025-10-08 at 10 42 47 AM" src="https://github.com/user-attachments/assets/efd87613-d8b9-4b02-9293-1ccee7c5ca2d" />
+
+21.
