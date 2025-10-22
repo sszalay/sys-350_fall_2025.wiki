@@ -242,4 +242,9 @@ Make sure that the vcenter server is connected to `350-internal`
 <img width="960" height="487" alt="{7F80DBD2-4C05-4805-BC28-54AE2E3F19FC}" src="https://github.com/user-attachments/assets/46343c5f-451c-43b3-b84f-8d1e08c52782" />
 
 26.
+Then you can access vcenter via `https://vcenter.scott.local:5480` then you can continue to configure to Stage 2. Here are the settings:
+
+<img width="1479" height="726" alt="{2137EBDB-16B3-4719-9831-D0B78607A07B}" src="https://github.com/user-attachments/assets/07326b1d-7d5d-4ba1-90d2-0e94d47dbdb2" />
+
+27.
 
