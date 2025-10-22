@@ -236,3 +236,10 @@ Here are the config settings I set:
 <img width="664" height="696" alt="{03E0991E-4B75-4E66-9BA5-FB52B489A043}" src="https://github.com/user-attachments/assets/b71a9a92-218b-4502-bddd-91800eebd692" />
 
 25.
+After the Stage 1 install if you run into this:
+
+Make sure that the vcenter server is connected to `350-internal`
+<img width="960" height="487" alt="{7F80DBD2-4C05-4805-BC28-54AE2E3F19FC}" src="https://github.com/user-attachments/assets/46343c5f-451c-43b3-b84f-8d1e08c52782" />
+
+26.
+
