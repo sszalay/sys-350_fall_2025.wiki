@@ -231,3 +231,8 @@ Then set a VCSA root password and DON'T FORGET IT!! Then next set small and THIN
 <img width="738" height="482" alt="{52A96667-E15D-440B-928C-7933C009C4AB}" src="https://github.com/user-attachments/assets/35313e5d-b457-497f-9452-ecc1d3055d0c" />
 
 24.
+Here are the config settings I set:
+
+<img width="664" height="696" alt="{03E0991E-4B75-4E66-9BA5-FB52B489A043}" src="https://github.com/user-attachments/assets/b71a9a92-218b-4502-bddd-91800eebd692" />
+
+25.
