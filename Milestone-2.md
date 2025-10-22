@@ -246,5 +246,9 @@ Then you can access vcenter via `https://vcenter.scott.local:5480` then you can 
 
 <img width="1479" height="726" alt="{2137EBDB-16B3-4719-9831-D0B78607A07B}" src="https://github.com/user-attachments/assets/07326b1d-7d5d-4ba1-90d2-0e94d47dbdb2" />
 
+<img width="868" height="584" alt="{A698F2C9-0657-4E61-932E-2F3FCF424A81}" src="https://github.com/user-attachments/assets/76860251-8c77-4482-a4c3-b62549a2a979" />
+
+Then install!!
+
 27.
 
