@@ -222,3 +222,12 @@ root
 
 (ESXI HOST CLIENT PASSWD)
 ```
+
+23.
+Then set a VCSA root password and DON'T FORGET IT!! Then next set small and THIN DISK!!
+
+<img width="786" height="539" alt="{503EF3F1-16C3-41EB-8905-98A18B11E405}" src="https://github.com/user-attachments/assets/122e5119-e86a-48fc-ac4c-8d511e24003f" />
+
+<img width="738" height="482" alt="{52A96667-E15D-440B-928C-7933C009C4AB}" src="https://github.com/user-attachments/assets/35313e5d-b457-497f-9452-ecc1d3055d0c" />
+
+24.
