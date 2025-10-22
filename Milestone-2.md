@@ -209,3 +209,16 @@ cd lin64/
 
 Which gets this window to pop up:
 <img width="1038" height="833" alt="Screenshot 2025-10-08 at 10 54 57 AM" src="https://github.com/user-attachments/assets/f23991de-508e-4270-94d7-3fb1592459b4" />
+
+22.
+Here are the creds for the install page:
+
+```
+192.168.3.225
+
+443
+
+root
+
+(ESXI HOST CLIENT PASSWD)
+```
