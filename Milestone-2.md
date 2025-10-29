@@ -294,6 +294,8 @@ Here are the settings to add the host:
 
 <img width="1373" height="626" alt="{6C634D84-0DD9-4278-945D-A84C99C1AD07}" src="https://github.com/user-attachments/assets/407136d9-f78a-4ff0-9f52-a8f534cb5876" />
 
+<img width="911" height="553" alt="Screenshot 2025-10-29 at 12 53 45 PM" src="https://github.com/user-attachments/assets/0c029036-ded0-48c8-9373-b61c54202a90" />
+
 34.
 
 
