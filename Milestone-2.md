@@ -288,6 +288,8 @@ Here are the settings to add the host:
 
 <img width="760" height="377" alt="{588068D3-DC71-4729-B916-9FD283B1428D}" src="https://github.com/user-attachments/assets/2cf7e2d8-ffd0-4c7b-accf-d94998114a40" />
 
+### Deliverable 2:
+
 33.
 
 
