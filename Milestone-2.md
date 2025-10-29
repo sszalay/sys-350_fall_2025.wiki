@@ -233,7 +233,7 @@ Then set a VCSA root password and DON'T FORGET IT!! Then next set small and THIN
 24.
 Here are the config settings I set:
 
-<img width="664" height="696" alt="{03E0991E-4B75-4E66-9BA5-FB52B489A043}" src="https://github.com/user-attachments/assets/b71a9a92-218b-4502-bddd-91800eebd692" />
+<img width="684" height="703" alt="{A2A6B274-58D1-4E24-A067-64A70AB1FCB3}" src="https://github.com/user-attachments/assets/f05bb430-f698-4f8c-b353-9024e464a79a" />
 
 25.
 After the Stage 1 install if you run into this:
