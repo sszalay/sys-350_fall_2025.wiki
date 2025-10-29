@@ -292,6 +292,9 @@ Here are the settings to add the host:
 
 33.
 
+<img width="1373" height="626" alt="{6C634D84-0DD9-4278-945D-A84C99C1AD07}" src="https://github.com/user-attachments/assets/407136d9-f78a-4ff0-9f52-a8f534cb5876" />
+
+34.
 
 
 
