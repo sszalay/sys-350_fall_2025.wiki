@@ -272,6 +272,24 @@ Next we need to add a host to the new datacenter.
 <img width="510" height="399" alt="{B996630D-4C74-4365-BDBC-CDCFDAE11832}" src="https://github.com/user-attachments/assets/e953296c-695f-4871-a0e0-e17a092e9702" />
 
 32.
+Here are the settings to add the host:
+
+<img width="867" height="176" alt="{6341B49F-EAAD-4D2C-AB73-62A3FABCC399}" src="https://github.com/user-attachments/assets/a2deae49-bf3d-4205-b4f1-1fb4c59df016" />
+
+<img width="877" height="215" alt="{F94A079E-F4BB-4CE0-BCF6-7FC3432BAEDA}" src="https://github.com/user-attachments/assets/0b2d8bf7-2f32-43a9-aaae-f743b4297b99" />
+
+<img width="966" height="371" alt="{3895D71B-E1A3-40F7-AB7C-EAE5C122F165}" src="https://github.com/user-attachments/assets/cb9713ac-ee4f-4723-b4c8-81bde260e7ec" />
+
+<img width="932" height="478" alt="{9744634A-A5AC-4684-862C-90E6B1BD134B}" src="https://github.com/user-attachments/assets/f4f121f8-c08c-472c-afe4-41b734fa5839" />
+
+<img width="918" height="367" alt="{2AB15790-4023-44D8-AD49-1E330B71EC70}" src="https://github.com/user-attachments/assets/42a38374-2132-4943-8be3-82079b96485b" />
+
+<img width="738" height="357" alt="{51FF9606-04BA-4D8F-B6A0-D929495187F1}" src="https://github.com/user-attachments/assets/75ca0d1a-f555-4917-b8e4-9a5cf693a99f" />
+
+<img width="760" height="377" alt="{588068D3-DC71-4729-B916-9FD283B1428D}" src="https://github.com/user-attachments/assets/2cf7e2d8-ffd0-4c7b-accf-d94998114a40" />
+
+33.
+
 
 
 
