@@ -257,5 +257,9 @@ Success!!
 <img width="960" height="325" alt="{D2D15DA5-F8D6-465D-AFA5-2AB035D5B438}" src="https://github.com/user-attachments/assets/0f8f0892-2b09-4b1f-ba7b-b58d0c5f90fa" />
 
 29.
+goto `https://vcenter.scott.local:5480` and login with `root` and the passwd
+
+
+30.
 Next goto `https://vcenter.scott.local:443` and login with `administrator@vsphere.local` and the passwd
 
