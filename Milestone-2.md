@@ -262,11 +262,16 @@ goto `https://vcenter.scott.local:5480` and login with `root` and the passwd
 `actually you can skip the update part`
 
 30.
-Next goto `https://vcenter.scott.local:443` and login with `administrator@vsphere.local` and the passwd. Then once your in create a new datacenter.
+Next goto `https://vcenter.scott.local:443` and login with `administrator@vsphere.local` and the passwd. Then once your in create a new datacenter called `SYS350`.
 
 <img width="508" height="513" alt="{B3E33FB3-C890-4AED-A509-61891F0478E0}" src="https://github.com/user-attachments/assets/9ce29f34-5be7-4209-9c19-130d3ee082c0" />
 
 31.
+Next we need to add a host to the new datacenter.
+
+<img width="510" height="399" alt="{B996630D-4C74-4365-BDBC-CDCFDAE11832}" src="https://github.com/user-attachments/assets/e953296c-695f-4871-a0e0-e17a092e9702" />
+
+32.
 
 
 
