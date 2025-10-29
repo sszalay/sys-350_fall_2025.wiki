@@ -247,5 +247,10 @@ Next is this page:
 <img width="1062" height="565" alt="{3958D479-53F7-4D15-967C-6362AA72B6E3}" src="https://github.com/user-attachments/assets/fdb81b7f-8623-42bc-b3e7-a2cdf29f65cf" />
 
 27.
+Create SSO SAVE password!!
+
+<img width="750" height="595" alt="{CD7C4964-C4DD-43E4-9DFF-39195A0854C3}" src="https://github.com/user-attachments/assets/f7f8e872-b8c2-404b-b858-80f049c936eb" />
+
+28.
 
 
