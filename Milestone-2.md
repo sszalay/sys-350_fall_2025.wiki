@@ -239,7 +239,7 @@ Here are the config settings I set:
 After the Stage 1 install if you run into this:
 
 Make sure that the vcenter server is connected to `350-internal`
-<img width="960" height="487" alt="{7F80DBD2-4C05-4805-BC28-54AE2E3F19FC}" src="https://github.com/user-attachments/assets/46343c5f-451c-43b3-b84f-8d1e08c52782" />
+<img width="935" height="347" alt="{D4025639-D5A4-4C86-B7D0-3DC5D9740E05}" src="https://github.com/user-attachments/assets/8fac9f52-a869-41af-a2a4-191effe533ad" />
 
 26.
 Then you can access vcenter via `https://vcenter.scott.local:5480` then you can continue to configure to Stage 2. Here are the settings:
