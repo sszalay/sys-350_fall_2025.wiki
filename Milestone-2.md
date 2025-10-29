@@ -262,5 +262,11 @@ goto `https://vcenter.scott.local:5480` and login with `root` and the passwd
 `actually you can skip the update part`
 
 30.
-Next goto `https://vcenter.scott.local:443` and login with `administrator@vsphere.local` and the passwd
+Next goto `https://vcenter.scott.local:443` and login with `administrator@vsphere.local` and the passwd. Then once your in create a new datacenter.
+
+<img width="508" height="513" alt="{B3E33FB3-C890-4AED-A509-61891F0478E0}" src="https://github.com/user-attachments/assets/9ce29f34-5be7-4209-9c19-130d3ee082c0" />
+
+31.
+
+
 
