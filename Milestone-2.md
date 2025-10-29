@@ -259,6 +259,7 @@ Success!!
 29.
 goto `https://vcenter.scott.local:5480` and login with `root` and the passwd
 
+`actually you can skip the update part`
 
 30.
 Next goto `https://vcenter.scott.local:443` and login with `administrator@vsphere.local` and the passwd
