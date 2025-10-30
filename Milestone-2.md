@@ -297,6 +297,13 @@ Here are the settings to add the host:
 <img width="911" height="553" alt="Screenshot 2025-10-29 at 12 53 45 PM" src="https://github.com/user-attachments/assets/0c029036-ded0-48c8-9373-b61c54202a90" />
 
 34.
+Next to join vcenter to the domain click the hamburger menu in the top left. Then under Single Sign On click Configuration.
 
+<img width="1023" height="709" alt="Screenshot 2025-10-30 at 1 00 18 PM" src="https://github.com/user-attachments/assets/49753228-a48a-4928-a77d-fb21fbd2420f" />
 
+<img width="604" height="391" alt="Screenshot 2025-10-30 at 1 01 04 PM" src="https://github.com/user-attachments/assets/cbe3fa31-25b4-4f83-b3c9-fa66f3e732a5" />
+
+<img width="841" height="349" alt="Screenshot 2025-10-30 at 1 01 21 PM" src="https://github.com/user-attachments/assets/0dc6d1ef-b46c-49c2-8f05-5b2f7bf440ad" />
+
+35.
 
