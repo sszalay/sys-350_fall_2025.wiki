@@ -306,4 +306,4 @@ Next to join vcenter to the domain click the hamburger menu in the top left. The
 <img width="841" height="349" alt="Screenshot 2025-10-30 at 1 01 21 PM" src="https://github.com/user-attachments/assets/0dc6d1ef-b46c-49c2-8f05-5b2f7bf440ad" />
 
 35.
-
+Error here stopped me from continuing.
