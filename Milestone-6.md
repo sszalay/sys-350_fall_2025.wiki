@@ -69,7 +69,7 @@ Select the drive and hit `Next`.
 <img width="669" height="514" alt="{71549B42-C832-490F-8BE0-CF06E0D88CE0}" src="https://github.com/user-attachments/assets/e26dc0fe-3b35-4a80-8040-e33979374b80" />
 
 13.
-Now the installation will actually begin.
+Now the installation will actually begin. This took about `10 mins` then it restarts after.
 
 <img width="674" height="496" alt="{410D5FBF-4FCD-435C-857B-497C122B3AC8}" src="https://github.com/user-attachments/assets/1b392d6b-1d8d-49ce-a2ac-fa61f9925bbe" />
 
