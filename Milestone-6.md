@@ -141,4 +141,12 @@ Search for `Hyper-V Manager` in the search bar. Also pin it to the taskbar for e
 <img width="972" height="731" alt="{2BD1673F-A318-4132-AE39-3855E28F01CA}" src="https://github.com/user-attachments/assets/ba1ae732-b04f-4d1f-a9bc-f48514174e1c" />
 
 23.
+Create a new `external` virtual switch called `Hyper-V WAN`. Make sure it is connected to our network adapter *(since we disable all but the one we need there should only be one but you can go back to control panel to double check)*. Make another one but this one is an `internal` switch called `LAN-INTERNAL`.
+
+<img width="307" height="57" alt="{7F5330D6-9101-4AC2-8C3B-45B102B6ED1A}" src="https://github.com/user-attachments/assets/473e7dec-8866-4199-857d-1b2b6e5f8530" />
+
+<img width="235" height="152" alt="{0E04581B-580B-438C-BACF-DD3D6E1D04CF}" src="https://github.com/user-attachments/assets/810c7645-1701-419f-adeb-b71d88e82830" />
+
+24.
+
 
