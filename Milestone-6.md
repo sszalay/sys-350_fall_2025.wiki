@@ -84,7 +84,11 @@ After logging in your screen will look like this. Select `Yes` to be discoverabl
 <img width="1047" height="796" alt="{91E3FEAB-E252-45F5-8A73-BBFE477CD89A}" src="https://github.com/user-attachments/assets/966e3afd-d51a-498a-abe0-b4ad4daf68a9" />
 
 16.
+Next open up `PowerShell` then run the command `sconfig`. Select the option to configure the network adapter settings. Then set the network adapter address. Set it to this. After a popup will ask if you want other PC's to discover this one. Select `Yes`.
 
+<img width="372" height="85" alt="{5BB54F70-3DC8-438A-9215-E5F93CD05FBC}" src="https://github.com/user-attachments/assets/00518b51-e969-47a3-983b-59c7729b5142" />
+
+17.
 
 
 
