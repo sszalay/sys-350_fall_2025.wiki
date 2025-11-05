@@ -174,6 +174,13 @@ After `Windows Admin Center` is installed it will open in the browser, and updat
 
 <img width="1025" height="770" alt="{1489F915-789A-4733-B2D6-7CD4880C6B69}" src="https://github.com/user-attachments/assets/e53927c7-7cbb-4944-afc2-5a275f17abce" />
 
+### Deliverable 2:
+
 29.
+
+<img width="1051" height="790" alt="{E45CFED3-C653-4EC6-9EA4-BF22A4208D6D}" src="https://github.com/user-attachments/assets/42666280-a293-4786-81bc-5831855ea5e3" />
+
+30.
+
 
 
