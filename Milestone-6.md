@@ -165,5 +165,10 @@ In Server Manager click `Local Server` and on the right side it says `IE Enhance
 
 
 27.
+With `Google Chrome` type in this URL `https://aka.ms/WACDownload`. After it downloads open it. Click `Next` then accept the terms, then click 'Next' after it installs it will prompt your to select a certificate. Choose `Generate a self-signed cert`.
+
+<img width="699" height="571" alt="{78299AA6-F853-460B-ABF6-2E5FB52F8958}" src="https://github.com/user-attachments/assets/7238e633-8f38-4fc9-b81d-580841fe53b0" />
+
+28.
 
 
