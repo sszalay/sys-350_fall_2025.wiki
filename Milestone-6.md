@@ -74,6 +74,17 @@ Now the installation will actually begin. This took about `10 mins` then it rest
 <img width="674" height="496" alt="{410D5FBF-4FCD-435C-857B-497C122B3AC8}" src="https://github.com/user-attachments/assets/1b392d6b-1d8d-49ce-a2ac-fa61f9925bbe" />
 
 14.
+After the automatic reboot you will be at this screen. Create a password for `Administartor` and save it!!. Then Login.
+
+<img width="1026" height="764" alt="{2D3295BD-7E74-4623-BA6C-D58B080DFB89}" src="https://github.com/user-attachments/assets/c9e76c4f-d4e5-477b-92be-ab3e8693a12a" />
+
+15.
+After logging in your screen will look like this.
+
+<img width="1047" height="796" alt="{91E3FEAB-E252-45F5-8A73-BBFE477CD89A}" src="https://github.com/user-attachments/assets/966e3afd-d51a-498a-abe0-b4ad4daf68a9" />
+
+16.
+
 
 
 
