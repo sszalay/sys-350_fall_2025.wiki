@@ -170,5 +170,10 @@ With `Google Chrome` type in this URL `https://aka.ms/WACDownload`. After it dow
 <img width="699" height="571" alt="{78299AA6-F853-460B-ABF6-2E5FB52F8958}" src="https://github.com/user-attachments/assets/7238e633-8f38-4fc9-b81d-580841fe53b0" />
 
 28.
+After `Windows Admin Center` is installed it will open in the browser, and update all of the extensions for like 5 mins.
+
+<img width="1025" height="770" alt="{1489F915-789A-4733-B2D6-7CD4880C6B69}" src="https://github.com/user-attachments/assets/e53927c7-7cbb-4944-afc2-5a275f17abce" />
+
+29.
 
 
