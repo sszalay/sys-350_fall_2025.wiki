@@ -79,7 +79,7 @@ After the automatic reboot you will be at this screen. Create a password for `Ad
 <img width="1026" height="764" alt="{2D3295BD-7E74-4623-BA6C-D58B080DFB89}" src="https://github.com/user-attachments/assets/c9e76c4f-d4e5-477b-92be-ab3e8693a12a" />
 
 15.
-After logging in your screen will look like this.
+After logging in your screen will look like this. Select `Yes` to be discoverable on `cyber.local`.
 
 <img width="1047" height="796" alt="{91E3FEAB-E252-45F5-8A73-BBFE477CD89A}" src="https://github.com/user-attachments/assets/966e3afd-d51a-498a-abe0-b4ad4daf68a9" />
 
