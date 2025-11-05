@@ -145,6 +145,7 @@ Create a new `external` virtual switch called `Hyper-V WAN`. Make sure it is con
 
 <img width="307" height="57" alt="{7F5330D6-9101-4AC2-8C3B-45B102B6ED1A}" src="https://github.com/user-attachments/assets/473e7dec-8866-4199-857d-1b2b6e5f8530" />
 
+
 <img width="235" height="152" alt="{0E04581B-580B-438C-BACF-DD3D6E1D04CF}" src="https://github.com/user-attachments/assets/810c7645-1701-419f-adeb-b71d88e82830" />
 
 24.
