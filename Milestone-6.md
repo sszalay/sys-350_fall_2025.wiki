@@ -114,5 +114,9 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
 <img width="728" height="51" alt="{AE6D6E42-7BF0-45EB-BF73-39E3E64E4569}" src="https://github.com/user-attachments/assets/699fa095-46d3-4d98-b9a3-07c88eb2157d" />
 
 19.
+While its rebooting unplug your USB if you haven't already. When you log back in you should see Hyper-V in the Server Manager and have Internet connection.
 
+<img width="918" height="667" alt="{0480C616-0692-4EF8-8BD5-91743A56A6FC}" src="https://github.com/user-attachments/assets/202248b0-e3ff-4950-a598-615a9ceebd34" />
+
+20.
 
