@@ -145,9 +145,17 @@ Create a new `external` virtual switch called `Hyper-V WAN`. Make sure it is con
 
 <img width="307" height="57" alt="{7F5330D6-9101-4AC2-8C3B-45B102B6ED1A}" src="https://github.com/user-attachments/assets/473e7dec-8866-4199-857d-1b2b6e5f8530" />
 
-
 <img width="235" height="152" alt="{0E04581B-580B-438C-BACF-DD3D6E1D04CF}" src="https://github.com/user-attachments/assets/810c7645-1701-419f-adeb-b71d88e82830" />
 
 24.
+Back in the `sconfig` menu change the `Date & Time` to be `Eastern Time`.
+
+<img width="461" height="495" alt="{AF0C96F3-8264-4E36-A37C-355B71A438B1}" src="https://github.com/user-attachments/assets/2c0f8eb4-8902-4f13-8864-1b4b76926ee7" />
+
+### Deliverable 1:
+
+25.
+
+<img width="1033" height="788" alt="{F5A0AB9D-9DA8-4FED-926A-4880CBDB630E}" src="https://github.com/user-attachments/assets/8ca4895b-6811-445e-bdda-0c1e70b022e6" />
 
 
