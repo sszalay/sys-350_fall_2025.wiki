@@ -159,9 +159,11 @@ Back in the `sconfig` menu change the `Date & Time` to be `Eastern Time`. Also s
 <img width="1033" height="788" alt="{F5A0AB9D-9DA8-4FED-926A-4880CBDB630E}" src="https://github.com/user-attachments/assets/8ca4895b-6811-445e-bdda-0c1e70b022e6" />
 
 26.
-Open `Internet Explorer` and click the cog in the top right. Go to `Security` then uncheck `Enable Protected Mode` for all Zones. Then use `Internet Explorer` to download `Google Chrome`.
+In Server Manager click `Local Server` and on the right side it says `IE Enhanced Security Configuration` click that and set it to off. After that go and install `Google Chrome` on `Internet Explorer`.
 
-<img width="423" height="539" alt="{6DF7583A-51EF-4BD5-8C1A-72B6A55F9DC6}" src="https://github.com/user-attachments/assets/64e46816-5c96-4cf2-83ce-7ad534a5c82c" />
+<img width="718" height="465" alt="{03250CB4-BBD1-43F4-B39E-ED3301A910DA}" src="https://github.com/user-attachments/assets/36fc80ff-93de-47e6-8283-9a8ae3b543e9" />
+
 
 27.
+
 
