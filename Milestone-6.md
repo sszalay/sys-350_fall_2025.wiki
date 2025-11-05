@@ -86,6 +86,12 @@ After logging in your screen will look like this. Select `Yes` to be discoverabl
 16.
 Next open up `PowerShell` then run the command `sconfig`. Select the option to configure the network adapter settings. Then set the network adapter address. Set it to this. After a popup will ask if you want other PC's to discover this one. Select `Yes`.
 
+```
+IP: 192.168.3.225
+Subnet Mask: 255.255.255.0
+Default Gateway: 192.168.3.250
+```
+
 <img width="372" height="85" alt="{5BB54F70-3DC8-438A-9215-E5F93CD05FBC}" src="https://github.com/user-attachments/assets/00518b51-e969-47a3-983b-59c7729b5142" />
 
 17.
