@@ -95,6 +95,16 @@ Default Gateway: 192.168.3.250
 <img width="372" height="85" alt="{5BB54F70-3DC8-438A-9215-E5F93CD05FBC}" src="https://github.com/user-attachments/assets/00518b51-e969-47a3-983b-59c7729b5142" />
 
 17.
+Then go back and do the same thing with the DNS servers.
+
+```
+DNS 1: 192.168.4.4
+DNS 2: 192.168.4.5
+```
+
+<img width="460" height="56" alt="{7A18199C-263B-4834-9A63-49BBA2A56E1D}" src="https://github.com/user-attachments/assets/23a40020-d4f0-42b9-ab37-439f43a3c242" />
+
+18.
 
 
 
