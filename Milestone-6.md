@@ -47,5 +47,10 @@ Accept the license terms then hit `Next`.
 <img width="668" height="500" alt="{82F2D4F8-AFD6-4853-975C-2479E2294329}" src="https://github.com/user-attachments/assets/d4241c9e-2f7e-44f9-b05d-91b3e16c336e" />
 
 10.
+Hit `Custom Install`.
+
+<img width="666" height="499" alt="{46FC9D29-129F-4B51-A651-CDF49340AD97}" src="https://github.com/user-attachments/assets/9f1ccff3-0e9c-4e9c-8ed3-0513b3aa5b4f" />
+
+11.
 
 
