@@ -105,13 +105,14 @@ DNS 2: 192.168.4.5
 <img width="460" height="56" alt="{7A18199C-263B-4834-9A63-49BBA2A56E1D}" src="https://github.com/user-attachments/assets/23a40020-d4f0-42b9-ab37-439f43a3c242" />
 
 18.
-Next to Install or rather enable `Hyper-V` we run this `PowerShell` command. Heres the link to the [page](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V?tabs=powershell&pivots=windows) I found this command. After enter `Y` then the server will restart.
+Next to Install or `Hyper-V` we run this `PowerShell` command. Heres the link to the [page](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/install-hyper-v?tabs=powershell&pivots=windows-server) I found this command. After enter `Y` then the server will restart. Make sure if you are looking at that link your on the `Windows Server` side not regular `Windows`. If you do run that command all it does is enable it so just run the correct line of `PowerShell` and you'll be good.
 
 ```
-Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
+Install-WindowsFeature -Name Hyper-V -ComputerName <computer_name> -IncludeManagementTools -Restart
 ```
 
-<img width="728" height="51" alt="{AE6D6E42-7BF0-45EB-BF73-39E3E64E4569}" src="https://github.com/user-attachments/assets/699fa095-46d3-4d98-b9a3-07c88eb2157d" />
+<img width="680" height="40" alt="{0E1F7976-3819-45D2-B383-0465D979258A}" src="https://github.com/user-attachments/assets/732b0a3c-ca21-453d-a15f-5955ccbad1c9" />
+
 
 19.
 While its rebooting unplug your USB if you haven't already. When you log back in you should see Hyper-V in the Server Manager and have Internet connection.
