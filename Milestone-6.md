@@ -16,3 +16,8 @@ Rest `super25` so we can boot with the USB.
 <img width="215" height="183" alt="{547AB82F-3FE9-472C-B21D-5532DCCC8B00}" src="https://github.com/user-attachments/assets/b92a8664-9608-4f0e-9470-58bb79ae4cd9" />
 
 4.
+When you reset the server open the virtual keyboard and on the `second` supermicro splash screen spam `F11` for the boot menu to popup.
+
+<img width="851" height="648" alt="{27DDD0B6-407E-4B3E-AE60-6B56B7951A95}" src="https://github.com/user-attachments/assets/89becab2-b60a-4c63-82bb-588a0f82caa7" />
+
+5.
