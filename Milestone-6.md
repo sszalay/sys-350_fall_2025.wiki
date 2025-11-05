@@ -6,3 +6,8 @@ Use Rufus to install Windows Server 2019 onto a USB stick.
 <img width="355" height="486" alt="{4D94D83A-7D1D-4160-A378-0114542C18CB}" src="https://github.com/user-attachments/assets/0a35f107-7803-43c0-8db1-9b7853604eb7" />
 
 2.
+Use iKVM to access the `super25` server after plugging in the USB stick.
+
+<img width="740" height="269" alt="{3A8C95AB-95F4-45C9-A6E1-F9DF289398EA}" src="https://github.com/user-attachments/assets/8fe96f86-6bd7-4fe0-9eb8-998c808cbba8" />
+
+3.
