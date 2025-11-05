@@ -105,7 +105,7 @@ DNS 2: 192.168.4.5
 <img width="460" height="56" alt="{7A18199C-263B-4834-9A63-49BBA2A56E1D}" src="https://github.com/user-attachments/assets/23a40020-d4f0-42b9-ab37-439f43a3c242" />
 
 18.
-Next to Install or rather enable `Hyper-V` we run this `PowerShell` command. Heres the link to the [page](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V?tabs=powershell&pivots=windows) I found this command.
+Next to Install or rather enable `Hyper-V` we run this `PowerShell` command. Heres the link to the [page](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V?tabs=powershell&pivots=windows) I found this command. After enter `Y` then the server will restart.
 
 ```
 Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
