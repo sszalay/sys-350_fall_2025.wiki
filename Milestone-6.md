@@ -122,9 +122,11 @@ While its rebooting unplug your USB if you haven't already. When you log back in
 Go to `Control Panel > Network Connections > Change Adapter Settings`. Go and `disable network device` to all of them besides `Ethernet 8`.
 
 *before*
+
 <img width="799" height="601" alt="{08C1A866-BDB8-4A6B-8E44-9ADD967E53C7}" src="https://github.com/user-attachments/assets/04b6554b-380e-4cf4-a6c0-c292876f1134" />
 
 *after*
+
 <img width="805" height="608" alt="{83F063B4-BCD3-4AF8-9377-EA1B9977EF67}" src="https://github.com/user-attachments/assets/1e76ccae-0cc2-41eb-92eb-45f56e4678d1" />
 
 21.
