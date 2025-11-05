@@ -42,4 +42,10 @@ Next select the last one on the list in this case `Windows Server 2019 Datacente
 <img width="683" height="501" alt="{0B6D3DED-857B-4814-930B-88A91B117A42}" src="https://github.com/user-attachments/assets/927f7b7b-b5f6-430d-a621-67935ba614bf" />
 
 9.
+Accept the license terms then hit `Next`.
+
+<img width="668" height="500" alt="{82F2D4F8-AFD6-4853-975C-2479E2294329}" src="https://github.com/user-attachments/assets/d4241c9e-2f7e-44f9-b05d-91b3e16c336e" />
+
+10.
+
 
