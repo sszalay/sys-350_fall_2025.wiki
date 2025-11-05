@@ -11,3 +11,8 @@ Use iKVM to access the `super25` server after plugging in the USB stick.
 <img width="740" height="269" alt="{3A8C95AB-95F4-45C9-A6E1-F9DF289398EA}" src="https://github.com/user-attachments/assets/8fe96f86-6bd7-4fe0-9eb8-998c808cbba8" />
 
 3.
+Rest `super25` so we can boot with the USB.
+
+<img width="215" height="183" alt="{547AB82F-3FE9-472C-B21D-5532DCCC8B00}" src="https://github.com/user-attachments/assets/b92a8664-9608-4f0e-9470-58bb79ae4cd9" />
+
+4.
