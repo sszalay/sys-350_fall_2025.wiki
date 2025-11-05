@@ -27,3 +27,8 @@ Then selexct the `UEFI` of your USB in the boot menu.
 <img width="347" height="347" alt="{DA90E015-0D19-43EE-B817-084A9C6D0C7C}" src="https://github.com/user-attachments/assets/c669c0f6-19da-4d7a-b1e4-0f093de81ccb" />
 
 6.
+If you get an error screen you need to go back and re invoke the boot menu and select `UEFI` USB not the one thats just the USB. Otherwise, this should have worked and you will be at this screen.
+
+<img width="651" height="486" alt="{C34128BC-F258-4E74-AFA3-6BB1715A32EE}" src="https://github.com/user-attachments/assets/dd1225d2-4f1b-4662-ad53-5e2072d59b85" />
+
+7.
