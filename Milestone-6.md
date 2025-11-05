@@ -55,6 +55,7 @@ Hit `Custom Install`.
 Now on this screen we will have a bunch of partitions from when we have ESXi running on this. Just delete all of them until we just have a ton of unallocated space.
 
 *Before deleting partitions*
+
 <img width="659" height="494" alt="{AA6EC5B2-3F59-4350-94C9-01DC8EDCA1D9}" src="https://github.com/user-attachments/assets/e546386d-8f8a-4d05-9dad-b76d1e6a0771" />
 
 *After deleting all of the partitions*
