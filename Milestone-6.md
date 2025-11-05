@@ -136,4 +136,9 @@ Back in `PowerShell` run `sconfig` and chnage the hostname to `super25`. This pr
 <img width="344" height="20" alt="{A50C8D68-EDBA-4848-9274-DD823798DB27}" src="https://github.com/user-attachments/assets/194708d0-8d3e-462f-9b74-e81b6767c517" />
 
 22.
+Search for `Hyper-V Manager` in the search bar. Also pin it to the taskbar for ease of use. Then select `SUPER25` and open the virtual switch manager.
+
+<img width="972" height="731" alt="{2BD1673F-A318-4132-AE39-3855E28F01CA}" src="https://github.com/user-attachments/assets/ba1ae732-b04f-4d1f-a9bc-f48514174e1c" />
+
+23.
 
