@@ -32,3 +32,8 @@ If you get an error screen you need to go back and re invoke the boot menu and s
 <img width="651" height="486" alt="{C34128BC-F258-4E74-AFA3-6BB1715A32EE}" src="https://github.com/user-attachments/assets/dd1225d2-4f1b-4662-ad53-5e2072d59b85" />
 
 7.
+Hit `Next` then click `Install now`.
+
+<img width="648" height="474" alt="{B4772927-6E9C-4E14-B7E9-1B1785543A67}" src="https://github.com/user-attachments/assets/8ce6d3da-b428-49a1-b9b8-ecc928f6b17b" />
+
+8.
