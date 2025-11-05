@@ -37,3 +37,9 @@ Hit `Next` then click `Install now`.
 <img width="648" height="474" alt="{B4772927-6E9C-4E14-B7E9-1B1785543A67}" src="https://github.com/user-attachments/assets/8ce6d3da-b428-49a1-b9b8-ecc928f6b17b" />
 
 8.
+Next select the last one on the list in this case `Windows Server 2019 Datacenter Evaluation (Desktop Experience)`
+
+<img width="683" height="501" alt="{0B6D3DED-857B-4814-930B-88A91B117A42}" src="https://github.com/user-attachments/assets/927f7b7b-b5f6-430d-a621-67935ba614bf" />
+
+9.
+
