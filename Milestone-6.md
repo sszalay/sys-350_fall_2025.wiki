@@ -130,4 +130,9 @@ Go to `Control Panel > Network Connections > Change Adapter Settings`. Go and `d
 <img width="805" height="608" alt="{83F063B4-BCD3-4AF8-9377-EA1B9977EF67}" src="https://github.com/user-attachments/assets/1e76ccae-0cc2-41eb-92eb-45f56e4678d1" />
 
 21.
+Back in `PowerShell` run `sconfig` and chnage the hostname to `super25`. This prompt another reboot.
+
+<img width="344" height="20" alt="{A50C8D68-EDBA-4848-9274-DD823798DB27}" src="https://github.com/user-attachments/assets/194708d0-8d3e-462f-9b74-e81b6767c517" />
+
+22.
 
