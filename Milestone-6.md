@@ -18,6 +18,12 @@ Rest `super25` so we can boot with the USB.
 4.
 When you reset the server open the virtual keyboard and on the `second` supermicro splash screen spam `F11` for the boot menu to popup.
 
-<img width="851" height="648" alt="{27DDD0B6-407E-4B3E-AE60-6B56B7951A95}" src="https://github.com/user-attachments/assets/89becab2-b60a-4c63-82bb-588a0f82caa7" />
+*This is the 1st splash screen*
+<img width="840" height="592" alt="{58731E64-5600-467E-B7AF-85040433193D}" src="https://github.com/user-attachments/assets/a7c862db-a6b4-41e4-9209-cbdbf9eaa3c4" />
 
 5.
+Then selexct the `UEFI` of your USB in the boot menu.
+
+<img width="347" height="347" alt="{DA90E015-0D19-43EE-B817-084A9C6D0C7C}" src="https://github.com/user-attachments/assets/c669c0f6-19da-4d7a-b1e4-0f093de81ccb" />
+
+6.
