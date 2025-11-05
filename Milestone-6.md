@@ -64,4 +64,11 @@ Now on this screen we will have a bunch of partitions from when we have ESXi run
 <img width="676" height="501" alt="{287E1421-6AA9-488C-A793-9C4372110FA3}" src="https://github.com/user-attachments/assets/3671098f-ed11-45b0-b650-f301aef80c5f" />
 
 12.
+Select the drive and hit `Next`.
+
+<img width="669" height="514" alt="{71549B42-C832-490F-8BE0-CF06E0D88CE0}" src="https://github.com/user-attachments/assets/e26dc0fe-3b35-4a80-8040-e33979374b80" />
+
+13.
+
+
 
