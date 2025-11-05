@@ -58,7 +58,9 @@ Now on this screen we will have a bunch of partitions from when we have ESXi run
 
 <img width="659" height="494" alt="{AA6EC5B2-3F59-4350-94C9-01DC8EDCA1D9}" src="https://github.com/user-attachments/assets/e546386d-8f8a-4d05-9dad-b76d1e6a0771" />
 
+
 *After deleting all of the partitions*
+
 <img width="676" height="501" alt="{287E1421-6AA9-488C-A793-9C4372110FA3}" src="https://github.com/user-attachments/assets/3671098f-ed11-45b0-b650-f301aef80c5f" />
 
 12.
