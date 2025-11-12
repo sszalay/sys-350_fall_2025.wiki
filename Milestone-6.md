@@ -191,6 +191,11 @@ To get the ISOs needed to install an OS on your VMs goto `rackstation2.cyber.loc
 <img width="1060" height="623" alt="{4C30563C-312D-4D90-9C32-92CECE283C01}" src="https://github.com/user-attachments/assets/7a529650-7fd6-4f9f-9a61-b15e33b04697" />
 
 32.
+Here are the settings for my `fw-super25` which is my pfSense VM.
+
+<img width="306" height="723" alt="{8561EA67-959E-4D3D-8948-8BDE40736998}" src="https://github.com/user-attachments/assets/1895d348-f3bd-48b0-9e28-dbaa79f68d38" />
+
+33.
 
 
 
