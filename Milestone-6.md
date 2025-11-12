@@ -186,6 +186,11 @@ Next go back to Hyper-V Manager to create a new VM. But before that this is a go
 <img width="940" height="722" alt="{4030A274-743F-48CC-AA00-68DA84EBBF90}" src="https://github.com/user-attachments/assets/d46a7699-9735-48dc-9610-3283c76d64ae" />
 
 31.
+To get the ISOs needed to install an OS on your VMs goto `rackstation2.cyber.local` and sign in with your `cyber.local` creds.
+
+<img width="1060" height="623" alt="{4C30563C-312D-4D90-9C32-92CECE283C01}" src="https://github.com/user-attachments/assets/7a529650-7fd6-4f9f-9a61-b15e33b04697" />
+
+32.
 
 
 
