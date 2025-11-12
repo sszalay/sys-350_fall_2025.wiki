@@ -196,6 +196,11 @@ Here are the settings for my `fw-super25` which is my pfSense VM.
 <img width="306" height="723" alt="{8561EA67-959E-4D3D-8948-8BDE40736998}" src="https://github.com/user-attachments/assets/1895d348-f3bd-48b0-9e28-dbaa79f68d38" />
 
 33.
+Do the same thing make a VM with a 21.7gb win11 hard drive on rackstation. Here are the settings. (By the way if you hit finish when making this VM and it freezes just wait it will be made.)
+
+<img width="302" height="760" alt="{9F9AB4E9-9319-43F0-B817-C2C5CC5EB702}" src="https://github.com/user-attachments/assets/e707174f-810e-43b3-99d3-3136f32e7127" />
+
+34.
 
 
 
