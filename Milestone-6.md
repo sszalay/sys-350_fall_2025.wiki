@@ -181,7 +181,7 @@ After `Windows Admin Center` is installed it will open in the browser, and updat
 <img width="1051" height="790" alt="{E45CFED3-C653-4EC6-9EA4-BF22A4208D6D}" src="https://github.com/user-attachments/assets/42666280-a293-4786-81bc-5831855ea5e3" />
 
 30.
-Next go back to Hyper-V Manager to create a new VM.
+Next go back to Hyper-V Manager to create a new VM. But before that this is a good time to setup `Chrome Remote Desktop`.
 
 <img width="940" height="722" alt="{4030A274-743F-48CC-AA00-68DA84EBBF90}" src="https://github.com/user-attachments/assets/d46a7699-9735-48dc-9610-3283c76d64ae" />
 
