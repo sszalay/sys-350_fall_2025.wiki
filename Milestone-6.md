@@ -202,5 +202,6 @@ Do the same thing make a VM with a 21.7gb win11 hard drive on rackstation. Here 
 
 34.
 
-`Here I had issues I couldn't figure out`
+`Here I had issues I couldn't figure out:`
+* my VMs couldn't ping google
 
